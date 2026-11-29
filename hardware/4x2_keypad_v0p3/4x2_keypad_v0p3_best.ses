@@ -1,0 +1,102 @@
+(session "4x2_keypad_v0p3"
+  (base_design "4x2_keypad_v0p3")
+  (placement
+    (resolution um 10)
+    (component "RP2040-ZERO:MODULE_RP2040-ZERO"
+      (place U1 1940625 -585000 front 0)
+    )
+    (component "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+      (place D10 1143000 -631000 front 0)
+      (place D11 1338500 -631000 front 0)
+      (place D12 1528000 -631000 front 0)
+      (place D13 1723000 -632500 front 0)
+      (place D14 1143000 -871500 front 0)
+      (place D15 1338500 -872500 front 0)
+      (place D16 1528000 -874000 front 0)
+      (place D17 1723000 -873000 front 0)
+    )
+    (component "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+      (place C5 1067000 -911000 front 180)
+      (place C6 1249625 -918000 front 180)
+      (place C7 1460000 -917000 front 180)
+      (place C8 1653000 -924000 front 180)
+    )
+    (component "cherrymx:SW_Cherry_MX_1.00u_Plate"
+      (place SW1 1166500 -507220 front 0)
+      (place SW2 1360500 -507220 front 0)
+      (place SW3 1554500 -507220 front 0)
+      (place SW4 1748500 -507220 front 0)
+      (place SW5 1166500 -749600 front 0)
+      (place SW6 1360500 -749600 front 0)
+      (place SW7 1554500 -749600 front 0)
+      (place SW8 1748500 -749600 front 0)
+    )
+    (component "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder::1"
+      (place C1 1046000 -669375 front 270)
+      (place C2 1246000 -668000 front 270)
+      (place C3 1447000 -668375 front 270)
+      (place C4 1646000 -666625 front 270)
+    )
+    (component "Diode_SMD:D_SOD-123"
+      (place D1 1059000 -586500 back 270)
+      (place D2 1261000 -586000 back 270)
+      (place D3 1463000 -586000 back 270)
+      (place D4 1660000 -586500 back 270)
+      (place D5 1064000 -831000 back 270)
+      (place D6 1263000 -833000 back 270)
+      (place D7 1461000 -833000 back 270)
+      (place D8 1661000 -833000 back 270)
+    )
+    (component "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad_TopOnly"
+      (place H1 994000 -495000 back 180)
+      (place H2 2078000 -492000 back 180)
+    )
+    (component "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+      (place R1 1931000 -752000 back 0)
+    )
+    (component "MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad_TopOnly::1"
+      (place H3 994998.169999999900000000000000000000 -910000 back 0)
+      (place H4 2079000 -910000 back 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.8-10.0.8~ubuntu24.04.1")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_635:330.2_um"
+        (shape
+          (circle F.Cu 6350 0 0)
+        )
+        (shape
+          (circle B.Cu 6350 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_800:400_um"
+        (shape
+          (circle F.Cu 8000 0 0)
+        )
+        (shape
+          (circle B.Cu 8000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+    )
+  )
+)

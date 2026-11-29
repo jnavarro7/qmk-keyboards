@@ -76,7 +76,40 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|110855000|63355000|cbedb622-a813-4e69-9d61-ec27782fc217|f8c7c970-9336-4be2-b59b-08651c45777a",
+          ""
+        ],
+        [
+          "courtyards_overlap|110855000|84405000|40e02675-8d02-464c-b661-f17eb90ff6ff|793b08e3-6a02-4405-9434-d6760d2051ea",
+          ""
+        ],
+        [
+          "courtyards_overlap|130405000|63355000|ace7bc2a-36c3-4fca-90d5-196d64e66cd4|b73bea00-1a64-4705-88d8-6e43f3993d4e",
+          ""
+        ],
+        [
+          "courtyards_overlap|130405000|84505000|103c3b0b-9c56-444c-86cb-ff6fba493534|47b22e4f-975f-43c7-aecf-753d62fd0ab6",
+          ""
+        ],
+        [
+          "courtyards_overlap|149355000|63355000|0f76c96c-41c0-4d75-9a0c-199fd43c8fcb|666ac208-b766-4587-8bde-e5f372c71ca9",
+          "We need to overlap for LEDs and Switches"
+        ],
+        [
+          "courtyards_overlap|149355000|84655000|b53e80f3-99c3-4b10-9d5c-6b861b881df6|f5730c7e-423e-465c-8ea9-b395c9fd394c",
+          ""
+        ],
+        [
+          "courtyards_overlap|168855000|63505000|394a20a4-8e2c-4c51-b6a0-d302aafcd77b|d87cd1eb-fd13-4bac-963b-324408337999",
+          ""
+        ],
+        [
+          "courtyards_overlap|168855000|84555000|4c2652d5-4c68-4d39-b77f-ff2350001f30|b18d3a4f-b8b6-4190-bee1-508395a4200e",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
